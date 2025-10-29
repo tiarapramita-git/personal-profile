@@ -1,70 +1,149 @@
-# Getting Started with Create React App
+# 🌐 Personal Portfolio - Tiara Pramita Sari
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Sebuah website **personal portfolio** yang dibuat menggunakan **React.js** dan **Tailwind CSS**, menampilkan profil, keterampilan, dan portofolio karya **Tiara Pramita Sari**.  
+Website ini dikembangkan sebagai implementasi tugas *Front-End Development (Slicing Figma to React)* pada mata kuliah **Pengembangan Aplikasi Web**.
 
-## Available Scripts
+## Link Screenshot Tampilan
+[Link Drive Screenshot](https://drive.google.com/drive/folders/1jsh4cAkpEf8JIao6PXKRJZOWTyJ4qbnW?usp=drive_link)
+---
 
-In the project directory, you can run:
+## 🧠 Deskripsi Proyek
 
-### `npm start`
+Website ini merupakan hasil slicing dari desain Figma **Personal Profile** dengan layout modern, clean, dan responsif.  
+Tampilan utama terdiri dari:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **Navbar** – Navigasi utama dengan desain clean dan shadow lembut.  
+- **Profile Card** – Latar gradient ungu-pink dengan informasi profil utama dan tombol aksi.  
+- **About Section** – Menampilkan deskripsi pribadi, bidang keahlian, dan tombol “Let’s Connect”.  
+- **Skills Section** – Daftar kemampuan utama menggunakan Tailwind grid layout.  
+- **Portfolio Section** – Menampilkan beberapa karya dengan gambar dari folder `assets/images`.  
+- **Contact Section** – Formulir dan informasi kontak untuk kolaborasi.  
+- **Footer** – Informasi hak cipta.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## ⚙️ Tech Stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- ⚛️ **React.js** – Library utama untuk membangun UI.  
+- 🎨 **Tailwind CSS** – Framework utility-first untuk styling.  
+- 💡 **JavaScript (ES6)** – Bahasa pemrograman utama.  
+- 🖼️ **Figma** – Sebagai referensi desain (UI slicing).  
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 📂 Struktur Folder
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```
+src/
+├── assets/
+│   └── images/
+│       └── profile.webp
+├── components/
+│   ├── Navbar.js
+│   ├── ProfileCard.js
+│   ├── AboutSection.js
+│   ├── SkillsSection.js
+│   ├── Portfolio.js
+│   ├── ContactSection.js
+│   └── Footer.js
+├── pages/
+│   └── Home.js
+├── App.js
+├── index.css
+└── index.js
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## 🚀 Cara Menjalankan Proyek
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+1. **Clone repository**
+   ```bash
+   git clone https://github.com/username/personal-portfolio-ferdi.git
+   cd personal-portfolio-ferdi
+   ```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+3. **Jalankan server pengembangan**
+   ```bash
+   npm start
+   ```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+4. **Buka di browser**
+   ```
+   http://localhost:3000
+   ```
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🎨 Konfigurasi Tailwind CSS
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+File `tailwind.config.js`:
 
-### Code Splitting
+```js
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: ["./src/**/*.{js,jsx,ts,tsx}"],
+  theme: {
+    extend: {
+      fontFamily: {
+        poppins: ['Poppins', 'sans-serif'],
+      },
+      colors: {
+        primary: "#7755FF",
+        secondary: "#FF54B0",
+      },
+    },
+  },
+  plugins: [],
+};
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+File `src/index.css`:
 
-### Analyzing the Bundle Size
+```css
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## 📸 Tampilan Halaman
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+| Section | Preview |
+|----------|----------|
+| Navbar | Clean white background with subtle shadow |
+| Profile Card | Gradient background, profile image & call-to-action buttons |
+| About | Personal bio, skill tags, gradient button “Let’s Connect” with icon |
+| Skills | Grid-based skill cards with icons & tool descriptions |
+| Portfolio | Project cards with real images from assets folder |
+| Contact | Simple contact form & personal info |
+| Footer | Minimal copyright section |
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 🧑‍🎨 Author
 
-### Deployment
+**Tiara Pramita Sari**  
+📍 Surabaya, Jawa Timur, Indonesia  
+📧 [tiarapramitasari@gmail.com](mailto:tiarapramitasari@gmail.com)  
+🔗 [LinkedIn](https://www.linkedin.com/in/tiarapramitasari/)  
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+---
 
-### `npm run build` fails to minify
+## 🪪 License
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This project is created for educational purposes under **MIT License**.  
+You are free to use, modify, and distribute it with attribution.
+
+---
+
+## ❤️ Credits
+
+Desain dan konsep berdasarkan mockup Figma:  
+**"Personal Profile" UI Kit – Adapted and coded by Tiara Pramita Sari.**
