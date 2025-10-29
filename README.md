@@ -3,8 +3,8 @@
 Sebuah website **personal portfolio** yang dibuat menggunakan **React.js** dan **Tailwind CSS**, menampilkan profil, keterampilan, dan portofolio karya **Tiara Pramita Sari**.  
 Website ini dikembangkan sebagai implementasi tugas *Front-End Development (Slicing Figma to React)* pada mata kuliah **Pengembangan Aplikasi Web**.
 
-## Link Screenshot Tampilan
 [Link Drive Screenshot](https://drive.google.com/drive/folders/1jsh4cAkpEf8JIao6PXKRJZOWTyJ4qbnW?usp=drive_link)
+Hasil Sreenshot dari tampilan website dan mobile view. 
 ---
 
 ## 🧠 Deskripsi Proyek
